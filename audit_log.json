@@ -1,0 +1,168 @@
+[
+  {
+    "timestamp": "2026-06-30T23:51:12.614500+00:00",
+    "content_id": "7c54a3ab-22cd-499d-9321-6aeea58aaeb1",
+    "creator_id": "test-user-1",
+    "attribution": "likely_human",
+    "confidence": 0.3,
+    "llm_score": 0.2,
+    "stylometric_score": 0.49,
+    "label": "Human writing likely: This text does not show strong signs of AI generation. This label is based on automated signals and is not a guarantee of authorship.",
+    "status": "classified"
+  },
+  {
+    "timestamp": "2026-06-30T23:55:10.636546+00:00",
+    "content_id": "6fabbcf0-4e2d-4dcd-9192-b1717fbb88be",
+    "creator_id": "test-user-1",
+    "attribution": "uncertain",
+    "confidence": 0.7,
+    "llm_score": 0.82,
+    "stylometric_score": 0.49,
+    "label": "Origin uncertain: This text has mixed signals, so the system cannot confidently determine whether it was AI-generated or human-written. Readers should not treat this as proof of AI use.",
+    "status": "classified"
+  },
+  {
+    "timestamp": "2026-07-01T00:22:14.239579+00:00",
+    "content_id": "746ee1f3-bace-4cae-afac-1de087cb6d60",
+    "creator_id": "test-user-2",
+    "attribution": "likely_human",
+    "confidence": 0.18,
+    "llm_score": 0.05,
+    "stylometric_score": 0.41,
+    "label": "Human writing likely: This text does not show strong signs of AI generation. This label is based on automated signals and is not a guarantee of authorship.",
+    "status": "classified"
+  },
+  {
+    "timestamp": "2026-07-01T00:22:29.263450+00:00",
+    "content_id": "ef3ca3ef-2f59-461f-b810-3eef4d9ac559",
+    "creator_id": "test-user-3",
+    "attribution": "likely_ai",
+    "confidence": 0.81,
+    "llm_score": 0.92,
+    "stylometric_score": 0.6,
+    "label": "AI use likely: This text shows strong signs of AI generation. This label is based on multiple automated signals and may be appealed by the creator.",
+    "status": "classified"
+  },
+  {
+    "timestamp": "2026-07-01T00:23:25.532379+00:00",
+    "content_id": "ef3ca3ef-2f59-461f-b810-3eef4d9ac559",
+    "creator_id": "test-user-3",
+    "status": "under_review",
+    "appeal_reasoning": "I wrote this myself and can provide drafts, notes, and revision history showing my process.",
+    "original_attribution": "likely_ai",
+    "original_confidence": 0.81,
+    "original_llm_score": 0.92,
+    "original_stylometric_score": 0.6,
+    "original_label": "AI use likely: This text shows strong signs of AI generation. This label is based on multiple automated signals and may be appealed by the creator."
+  },
+  {
+    "timestamp": "2026-07-01T00:25:40.239858+00:00",
+    "content_id": "873d6866-0a96-4a25-a3b4-9b84c626942d",
+    "creator_id": "ratelimit-test",
+    "attribution": "likely_human",
+    "confidence": 0.21,
+    "llm_score": 0.05,
+    "stylometric_score": 0.5,
+    "label": "Human writing likely: This text does not show strong signs of AI generation. This label is based on automated signals and is not a guarantee of authorship.",
+    "status": "classified"
+  },
+  {
+    "timestamp": "2026-07-01T00:25:54.936297+00:00",
+    "content_id": "999dcfe3-f691-4bb7-a115-45c6533e510c",
+    "creator_id": "ratelimit-test",
+    "attribution": "likely_human",
+    "confidence": 0.21,
+    "llm_score": 0.05,
+    "stylometric_score": 0.5,
+    "label": "Human writing likely: This text does not show strong signs of AI generation. This label is based on automated signals and is not a guarantee of authorship.",
+    "status": "classified"
+  },
+  {
+    "timestamp": "2026-07-01T00:25:55.866710+00:00",
+    "content_id": "c79529bf-415c-41cf-ac36-dacc882e7ebf",
+    "creator_id": "ratelimit-test",
+    "attribution": "likely_human",
+    "confidence": 0.21,
+    "llm_score": 0.05,
+    "stylometric_score": 0.5,
+    "label": "Human writing likely: This text does not show strong signs of AI generation. This label is based on automated signals and is not a guarantee of authorship.",
+    "status": "classified"
+  },
+  {
+    "timestamp": "2026-07-01T00:25:56.499211+00:00",
+    "content_id": "26863cee-6504-445a-b34d-e2ce6bf3758e",
+    "creator_id": "ratelimit-test",
+    "attribution": "likely_human",
+    "confidence": 0.21,
+    "llm_score": 0.05,
+    "stylometric_score": 0.5,
+    "label": "Human writing likely: This text does not show strong signs of AI generation. This label is based on automated signals and is not a guarantee of authorship.",
+    "status": "classified"
+  },
+  {
+    "timestamp": "2026-07-01T00:25:57.425282+00:00",
+    "content_id": "7786aa6f-3dbe-4bdd-b96e-7ddd56aadc4f",
+    "creator_id": "ratelimit-test",
+    "attribution": "likely_human",
+    "confidence": 0.21,
+    "llm_score": 0.05,
+    "stylometric_score": 0.5,
+    "label": "Human writing likely: This text does not show strong signs of AI generation. This label is based on automated signals and is not a guarantee of authorship.",
+    "status": "classified"
+  },
+  {
+    "timestamp": "2026-07-01T00:25:58.277982+00:00",
+    "content_id": "bf99a06f-ee31-41d5-b040-9391a9a78f1a",
+    "creator_id": "ratelimit-test",
+    "attribution": "likely_human",
+    "confidence": 0.21,
+    "llm_score": 0.05,
+    "stylometric_score": 0.5,
+    "label": "Human writing likely: This text does not show strong signs of AI generation. This label is based on automated signals and is not a guarantee of authorship.",
+    "status": "classified"
+  },
+  {
+    "timestamp": "2026-07-01T00:25:58.956870+00:00",
+    "content_id": "d2006a21-4767-4a64-a832-26514af62c8d",
+    "creator_id": "ratelimit-test",
+    "attribution": "likely_human",
+    "confidence": 0.21,
+    "llm_score": 0.05,
+    "stylometric_score": 0.5,
+    "label": "Human writing likely: This text does not show strong signs of AI generation. This label is based on automated signals and is not a guarantee of authorship.",
+    "status": "classified"
+  },
+  {
+    "timestamp": "2026-07-01T00:25:59.716558+00:00",
+    "content_id": "44e17cda-0b19-4ecf-87d6-5309f826f71e",
+    "creator_id": "ratelimit-test",
+    "attribution": "likely_human",
+    "confidence": 0.21,
+    "llm_score": 0.05,
+    "stylometric_score": 0.5,
+    "label": "Human writing likely: This text does not show strong signs of AI generation. This label is based on automated signals and is not a guarantee of authorship.",
+    "status": "classified"
+  },
+  {
+    "timestamp": "2026-07-01T00:26:00.478027+00:00",
+    "content_id": "354ed658-be33-4bbe-aad1-3cfb65d463a0",
+    "creator_id": "ratelimit-test",
+    "attribution": "likely_human",
+    "confidence": 0.21,
+    "llm_score": 0.05,
+    "stylometric_score": 0.5,
+    "label": "Human writing likely: This text does not show strong signs of AI generation. This label is based on automated signals and is not a guarantee of authorship.",
+    "status": "classified"
+  },
+  {
+    "timestamp": "2026-07-01T00:26:01.175704+00:00",
+    "content_id": "9ab762d0-31d6-4164-833c-934c3ce9253b",
+    "creator_id": "ratelimit-test",
+    "attribution": "likely_human",
+    "confidence": 0.21,
+    "llm_score": 0.05,
+    "stylometric_score": 0.5,
+    "label": "Human writing likely: This text does not show strong signs of AI generation. This label is based on automated signals and is not a guarantee of authorship.",
+    "status": "classified"
+  }
+]

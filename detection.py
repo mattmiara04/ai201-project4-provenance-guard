@@ -8,7 +8,7 @@ from groq import Groq
 
 load_dotenv()
 
-DEFAULT_GROQ_MODEL = "llama-3.1-8b-instant"
+DEFAULT_GROQ_MODEL = "llama-3.3-70b-versatile"
 
 
 def clamp_score(value):
@@ -36,21 +36,39 @@ def classify_with_groq(text):
     client = Groq(api_key=api_key)
 
     prompt = f"""
-You are part of a content attribution system.
-
-Analyze the submitted text and estimate whether it appears AI-generated.
+You are part of a writing provenance system. Your job is to estimate whether a submitted text was likely AI-generated or human-written.
 
 Return ONLY valid JSON in this exact format:
 {{
   "llm_score": 0.0
 }}
 
-Rules:
-- llm_score must be a number from 0.0 to 1.0.
-- 0.0 means very likely human-written.
-- 0.5 means uncertain.
-- 1.0 means very likely AI-generated.
-- Do not include any explanation.
+Score meaning:
+- 0.00 to 0.25 = strongly human-written
+- 0.26 to 0.45 = probably human-written
+- 0.46 to 0.65 = uncertain or mixed
+- 0.66 to 0.84 = probably AI-generated
+- 0.85 to 1.00 = strongly AI-generated
+
+Signals that should increase the AI score:
+- generic polished wording
+- phrases like "it is important to note", "furthermore", "in conclusion", "stakeholders must"
+- broad claims without personal detail
+- very balanced paragraph structure
+- neutral essay-like tone
+- repetitive transitions
+- vague formal language
+
+Signals that should decrease the AI score:
+- casual wording
+- typos or irregular grammar
+- personal details
+- unusual phrasing
+- uneven sentence structure
+- natural human specificity
+
+Important:
+A polished formal paragraph can be human-written, so do not automatically score it as AI. However, a generic, highly polished, broad paragraph with common AI-style transitions should receive a higher AI-likelihood score.
 
 Submitted text:
 \"\"\"{text}\"\"\"
