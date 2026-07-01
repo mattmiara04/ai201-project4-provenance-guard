@@ -474,3 +474,9 @@ flowchart TD
 
     Q[GET /log endpoint] --> I
 ```
+
+
+
+## Video Walkthrough
+
+https://drive.google.com/file/d/11vsUMp9hHnh-Au9XqeCsBMP2bRUAzoUu/view?usp=sharing
